@@ -42,8 +42,8 @@ Based in Antananarivo, Madagascar. 4 years of experience, working with local and
   <img src="https://streak-stats.demolab.com/?user=andritianaa&theme=default" alt="GitHub streak" />
 </p>
 
-### Work with me
+### Contact
 
-A product to build, AI to add to yours, or a project to take over?
+Feel free to reach out.
 
-[Email](mailto:andritiana@voaaro.com) · [Portfolio](https://andritiana.araylab.com) · [LinkedIn](https://www.linkedin.com/in/andritianaa/) · [X](https://x.com/andritianaaa) · [WhatsApp](https://wa.me/261386231963)
+[Email](mailto:andritiana@voaaro.com) · [Portfolio](https://andritiana.araylab.com) · [LinkedIn](https://www.linkedin.com/in/andritianaa/) · [WhatsApp](https://wa.me/261386231963)
