@@ -12,7 +12,7 @@ Based in Antananarivo, Madagascar. 4 years of experience, working with local and
 
 | Project                                                                                | What it is                                                                                                        | Built with                        |
 | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| [Le Petit Nid](https://c.lpn.mg)                                                       | School management on web and mobile: attendance, report cards, timetables, messaging, AI assistant and MCP server | Next.js, React Native, PostgreSQL |
+| [Le Petit Nid](https://lpn.mg)                                                         | Public website and school management on web and mobile: attendance, report cards, timetables, messaging, AI assistant and MCP server | Next.js, React Native, PostgreSQL |
 | [Pandorra.ai](https://pandorra.ai)                                                     | Platform for creating AI influencers: face, voice, video and lip-sync                                             | NestJS, BullMQ, OpenAI            |
 | [Voaaro](https://voaaro.com)                                                           | Business email, as SaaS or self-hosted: mailboxes, calendar, Drive and sending API                                | Rust, React, React Native         |
 | [YouSayBlue](https://yousayblue.com)                                                   | Spoken English practice with speech recognition and 7,500 dialogues                                               | React Native, Rust, PostgreSQL    |
@@ -46,4 +46,4 @@ Based in Antananarivo, Madagascar. 4 years of experience, working with local and
 
 Feel free to reach out.
 
-[Email](mailto:andritiana@voaaro.com) · [Portfolio](https://andritiana.araylab.com) · [LinkedIn](https://www.linkedin.com/in/andritianaa/) · [WhatsApp](https://wa.me/261386231963)
+[Email](mailto:andritiana@voaaro.com) · [Portfolio](https://andritiana.vercel.app) · [LinkedIn](https://www.linkedin.com/in/andritianaa/) · [WhatsApp](https://wa.me/261386231963)
